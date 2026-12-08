@@ -1,47 +1,52 @@
-<p align="center">
-  <img src="./assets/masthead.svg" width="100%" alt="Renato Fernandes — siksdev">
-</p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/renatoofernandes/"><b>LinkedIn</b></a>
-  &nbsp;&nbsp;/&nbsp;&nbsp;
-  <a href="https://discord.gg/bDWvGZuSRS"><b>SafeStudio</b></a>
-  &nbsp;&nbsp;/&nbsp;&nbsp;
-  <a href="https://github.com/siksdev/Safe-Pointing"><b>Safe Pointing</b></a>
-</p>
+# Renato Fernandes
 
-<br>
+**Software Development · C# · .NET · Web**
+
+Rio Grande do Sul, Brazil
+
+[LinkedIn](https://www.linkedin.com/in/renatoofernandes/) · [SafeStudio](https://discord.gg/bDWvGZuSRS)
 
 ## About
 
-I'm Renato, an **Analysis and Systems Development student** from Rio Grande do Sul, Brazil.
+Software Development student with hands-on experience
+building gameplay systems, interfaces and integrations
+through SafeStudio.
 
-I'm building my professional path around **C#, .NET and web development**. In parallel, I already ship real **RedM and FiveM systems through SafeStudio** — working across gameplay, interfaces, integrations and the practical problems that only show up once software is actually being used.
+Currently focused on C#, .NET and software architecture,
+with an interest in building maintainable and practical
+applications.
 
-I care more about understanding why a system works than making a demo look finished.
+## Technologies
 
-<br>
+| Area | Technologies |
+| :--- | :--- |
+| Software Development | C#, .NET |
+| Web Development | JavaScript, HTML, CSS |
+| Game Development | Lua, RedM, FiveM |
+| Version Control | Git, GitHub |
 
-<p align="center">
-  <img src="./assets/tracks.svg" width="100%" alt="Renato's development path: C#, .NET and web alongside SafeStudio production work">
-</p>
+## Selected projects
 
-<br>
+### [Safe Pointing](https://github.com/siksdev/Safe-Pointing)
 
-## Selected work
+Standalone RedM resource featuring camera-based raycasting
+and multiplayer synchronization.
 
-<a href="https://github.com/siksdev/Safe-Pointing">
-  <img src="./assets/safe-pointing.svg" width="100%" alt="Safe Pointing project case study">
-</a>
+`Lua` `Raycasting` `Network Events`
 
-**Safe Pointing** is a standalone RedM resource that uses camera-based raycasting so the character points where the player is actually looking. It synchronizes the behavior across players through optimized network events and is written in Lua 5.4 with a low CPU footprint.
+### [Logo Watermark](https://github.com/siksdev/Logo-Watermark-RedM-VORP)
 
-**[Explore the repository →](https://github.com/siksdev/Safe-Pointing)**
+Configurable in-game branding interface for RedM servers.
 
-<br>
+`Lua` `HTML` `CSS` `JavaScript`
+
+## Current focus
+
+- C# and .NET development
+- Software architecture and design patterns
+- Desktop applications and automation
 
 ---
 
-<sub>
-Based in Rio Grande do Sul, Brazil · currently deepening C# / .NET / web · shipping RedM & FiveM systems through SafeStudio.
-</sub>
+<sub>Building software. Learning continuously.</sub>
